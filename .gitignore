@@ -1,0 +1,17 @@
+# Ignore IDE project files
+.idea/
+*.iml
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore egg-info metadata
+*.egg-info/
+
+# Ignore lock files
+uv.lock
+
+# Optional: OS-specific files
+.DS_Store
+Thumbs.db
